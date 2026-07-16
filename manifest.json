@@ -1,0 +1,18 @@
+{
+  "latest_version": "0.2.0",
+  "published_at": "2026-07-16",
+  "channel": "stable",
+  "notes": [
+    "新增主动练题、两层提示和作答后解析流程",
+    "加入首批22道原创行测题和1道申论材料题",
+    "加入题库版本检查与更新提示功能"
+  ],
+  "update_page": "https://github.com/ajob65764-max/gongkao-coach-updates",
+  "packs": [
+    {
+      "name": "基础测试题库",
+      "version": "0.2.0",
+      "question_count": 23
+    }
+  ]
+}
